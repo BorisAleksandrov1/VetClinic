@@ -1,0 +1,14 @@
+C:\Users\Admin\Codes\CS\VetClinic\bin\Debug\net9.0\VetClinic.exe
+C:\Users\Admin\Codes\CS\VetClinic\bin\Debug\net9.0\VetClinic.deps.json
+C:\Users\Admin\Codes\CS\VetClinic\bin\Debug\net9.0\VetClinic.runtimeconfig.json
+C:\Users\Admin\Codes\CS\VetClinic\bin\Debug\net9.0\VetClinic.dll
+C:\Users\Admin\Codes\CS\VetClinic\bin\Debug\net9.0\VetClinic.pdb
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.AssemblyInfoInputs.cache
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.AssemblyInfo.cs
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.dll
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\refint\VetClinic.dll
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.pdb
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\VetClinic.genruntimeconfig.cache
+C:\Users\Admin\Codes\CS\VetClinic\obj\Debug\net9.0\ref\VetClinic.dll
